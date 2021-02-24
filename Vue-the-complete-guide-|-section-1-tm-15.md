@@ -1,5 +1,5 @@
 
-# Vue the complete guide | section 1: Getting started
+# Section 1: Getting started
 Vooral een intro voor Vue.JS, kleine demo hoe je een opzetje maakt voor vue met simpele commands.
 Uitleg over vue en vanilla javascript, waarom zou je vue gebruiken? Vue is vooral een handige tool voor developers om snel dingen te kunnen 
 bouwen die met vanilla JS meer (onnodig) tijd zouden kosten. Denk bijv aan binden van waardes of loopen door data.
@@ -7,12 +7,20 @@ Ook verteld Max kort wat je kan verwachten verder in de course en hoe je dit kun
 
 ![Screenshot_3](https://user-images.githubusercontent.com/43336468/108831396-597add80-75ca-11eb-8da6-ac45e6a1bb9c.png)
 
-# Vue the complete guide | section 2: Basics & Core concepts
+# Section 2: Basics & Core concepts
 Iets meer in depth op diverse vue attributes. Zo leer je hoe je v-bind kan gebruiken om waardes uit de js heel eenvoudig te koppelen aan elementen in de DOM. Ook leer je hoe je functies in methods kan definiëren. Om een waarde te binden aan de DOM moet je deze synthax gebruiken: ```{{ varName }}```.
 Op deze manier verbind je de waarde varName, je kan deze dus wrappen in alles wat je wilt bijv: ```<h1>{{ varName }}</h1>```, erg handig!
 Ook heb ik in deze sectie geleerd hoe watchers werken, erg handig als je in de gaten wilt houden of dependencies veranderen van waarde en daarop wilt reageren.
 
 ![Screenshot_2](https://user-images.githubusercontent.com/43336468/108832038-3e5c9d80-75cb-11eb-8c5b-0915b6c48a9b.png)
+
+# Section 3: Rendering conditional content
+Deze sectie is vooral gefocused op de het conditionele renderen van content. Je kan heel eenvoudig met ```V-if``` en ```V-else``` bepalen of content wel of niet moet worden gerenderen. Eenvoudig te koppelen aan bijv. een boolean in de js, true or false. Wat ik zelf in mijn projecten bij stage is vaak isLoading, hier maak ik dan een boolean van en zet ik standaard op true. Pas als de api calls binnen zijn en de alle functies klaar zet ik deze op false. Zo krijg je geen lege blokken op je pagina door bijv. een wat trage api call of functie. Erg handig!
+
+Los van het koppelen in de JS kan je ook de v-if gebruiken met een if statement in de vue zelf, handig voor kleine dingen maar ik zou oppassen dat je niet teveel logica in de vue schrijft, dit geeft Max ook aan. Zoals hieronder zie je hoe dat werkt, voor dit soort kleine checks is het prima:
+
+![Screenshot_1](https://user-images.githubusercontent.com/43336468/108833776-97c5cc00-75cd-11eb-9fa0-1c50f36a1e01.png)
+
 
 
 
