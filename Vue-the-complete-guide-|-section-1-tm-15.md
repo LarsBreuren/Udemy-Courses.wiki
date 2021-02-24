@@ -48,4 +48,5 @@ Duidelijke uitleg over de communicatie tussen components. Hoe child en parent co
 # Section 9: Diving deeper into components
 Max gaat iets meer de diepte in in deze sectie, een voornamelijk verschil is de global vs local components. Tot nu hebben we voornamelijk components global geregistreerd in de demo's, echter is dit niet schaalbaar en zal snel onoverzichtelijk zijn. + de initial load wordt er flink door belast. Voor kleine apps is dit geen probleem maar zodra project groter wordt zal je dit snel merken. Ook liet max zien hoe je met slots kan bepalen welke data waar komt als je een custom component tag als parent gebruikt, erg handig om te weten.
 
+![Screenshot_3](https://user-images.githubusercontent.com/43336468/108990497-3e29d400-7697-11eb-84f5-f8e3a5d84b5a.png)
 
