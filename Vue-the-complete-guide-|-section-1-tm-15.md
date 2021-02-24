@@ -21,6 +21,13 @@ Los van het koppelen in de JS kan je ook de v-if gebruiken met een if statement 
 
 ![Screenshot_1](https://user-images.githubusercontent.com/43336468/108833776-97c5cc00-75cd-11eb-9fa0-1c50f36a1e01.png)
 
+Sectie 4 ging over het maken van een spel. Erg leuk om te doen en om te testen wat je geleerd hebt. 
+De code ervan heb ik geupload naar de github onder de naam Monster slayer game.
+( Open de index.html file om het spel te spelen )
+
+![Screenshot_2](https://user-images.githubusercontent.com/43336468/108983833-9230ba80-768f-11eb-8fff-5dbaf4396016.png)
+
+
 
 
 
