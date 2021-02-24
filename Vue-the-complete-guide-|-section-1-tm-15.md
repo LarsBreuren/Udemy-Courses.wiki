@@ -33,6 +33,9 @@ Deze sectie ging vooral over hoe vue op de achtergrond draait. Hoe de refs werke
 Ook vertelde Max hoe de lifecycle in elkaar steekt (zoals hieronder). Dit is handig om te weten als je bepaalde functie wilt runnen zoals een functie die je initiele data ophaald en de isLoading state bepaald.
 ![lifecycle](https://user-images.githubusercontent.com/43336468/108987290-66afcf00-7693-11eb-874a-e446be14fb4a.png)
 
+# Section 6: Introducing components
+Max heeft laten zien waren components nuttig kunnen zijn en wanneer je ze gebruikt, enkele voordelen zijn dat je code overzichtelijk blijft en zo dus beter onderhoudbaar. Maar ook dat je code makkelijk kunt hergebruiken. Het is een beetje zoals een puzzelstuk, je bouwt een pagina op met deze stukjes die je eerder als component hebt gedefinieerd.
+
 
 
 
