@@ -28,6 +28,12 @@ De code ervan heb ik geupload naar de github onder de naam Monster slayer game.
 
 ![Screenshot_2](https://user-images.githubusercontent.com/43336468/108983833-9230ba80-768f-11eb-8fff-5dbaf4396016.png)
 
+# Section 5: Behind the scenes
+Deze sectie ging vooral over hoe vue op de achtergrond draait. Hoe de refs werken en hoe vue de DOM update. 
+Ook vertelde Max hoe de lifecycle in elkaar steekt (zoals hieronder). Dit is handig om te weten als je bepaalde functie wilt runnen zoals een functie die je initiele data ophaald en de isLoading state bepaald.
+![lifecycle](https://user-images.githubusercontent.com/43336468/108987290-66afcf00-7693-11eb-874a-e446be14fb4a.png)
+
+
 
 
 
