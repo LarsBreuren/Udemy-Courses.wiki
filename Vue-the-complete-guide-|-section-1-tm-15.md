@@ -36,7 +36,9 @@ Ook vertelde Max hoe de lifecycle in elkaar steekt (zoals hieronder). Dit is han
 # Section 6: Introducing components
 Max heeft laten zien waren components nuttig kunnen zijn en wanneer je ze gebruikt, enkele voordelen zijn dat je code overzichtelijk blijft en zo dus beter onderhoudbaar. Maar ook dat je code makkelijk kunt hergebruiken. Het is een beetje zoals een puzzelstuk, je bouwt een pagina op met deze stukjes die je eerder als component hebt gedefinieerd.
 
-
+# Section 7: Development setup
+In deze sectie liet max zien hoe je een effectieve setup kunt maken.Hotreloads, watchers, components, Vue CLI, scalable apps. The good stuff dus.
+Korte uitleg over CLI, simpele manier om snel een effectieve strucuur op te zetten. Die dus veel beter scalable zijn. Ook korte uitleg over nodeJS etc. En je leert simpele commands om een basic vue App te maken.
 
 
 
