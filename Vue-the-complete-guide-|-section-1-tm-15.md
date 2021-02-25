@@ -53,3 +53,15 @@ Max gaat iets meer de diepte in in deze sectie, een voornamelijk verschil is de 
 # Section 10: Learning resources app
 Een project over components, erg leerzaam. Ik heb Max stap voor stap gevolgd om tot een mooi eindproduct te komen. Code in de github.
 ![Screenshot_5](https://user-images.githubusercontent.com/43336468/108991170-08391f80-7698-11eb-930c-b69c9f82cbbe.png)
+
+# Section 11: Forms
+Max legt hierin uit hoe je v-model en inputs kan koppelen aan het gebruik van forms. Erg interessant om te zien hoe je vue voor dit soort dingen kan inzetten. Zeer eenvoudige validatie die je door kan koppelen aan de js. 
+
+![sec11](https://user-images.githubusercontent.com/43336468/109138863-2156d480-775b-11eb-8975-beb6ea53497f.png)
+
+# Section 12: HTTP requests
+Tot nu toe als ik met data heb gewerkt en de pagina refresh is de data weg, zodra je de app live zet wil je natuurlijk dat die data blijft bestaan. Max laat zien hoe je dat met firebase kan doen. Doormiddel van een Axios get halen we data binnen van firebase en kunnen deze ook weer terug sturen. Ook leren we hoe je bepaalde states kunt handelen stel je hebt geen data.
+Voorbeeld Axios vs fetch, kinderspel.
+![Screenshot_6](https://user-images.githubusercontent.com/43336468/109139956-629bb400-775c-11eb-9c07-47cd113b9c80.png)
+
+
