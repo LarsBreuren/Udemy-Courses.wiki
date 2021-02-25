@@ -61,7 +61,7 @@ Max legt hierin uit hoe je v-model en inputs kan koppelen aan het gebruik van fo
 
 # Section 12: HTTP requests
 Tot nu toe als ik met data heb gewerkt en de pagina refresh is de data weg, zodra je de app live zet wil je natuurlijk dat die data blijft bestaan. Max laat zien hoe je dat met firebase kan doen. Doormiddel van een Axios get halen we data binnen van firebase en kunnen deze ook weer terug sturen. Ook leren we hoe je bepaalde states kunt handelen stel je hebt geen data.
-Voorbeeld Axios vs fetch, kinderspel.
+Voorbeeld Axios vs fetch, kinderspel:
 
 ![Screenshot_6](https://user-images.githubusercontent.com/43336468/109139956-629bb400-775c-11eb-9c07-47cd113b9c80.png)
 
