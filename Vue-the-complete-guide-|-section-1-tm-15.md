@@ -70,9 +70,15 @@ Max legt uit in deze sectie hoe je SPA's maakt met vue, en hoe je de routing hie
 
 ![Screenshot_8](https://user-images.githubusercontent.com/43336468/109141137-ae9b2880-775d-11eb-9e08-5a3a52adb553.png)
 
-# Section 14: 
+# Section 14: Animaties
 Smooth is good, een web app voelt toch een stuk beter aan met mooie animaties. In deze sectie liet max zien hoe je o.a lists kunt animeren.
 Leuk om te zien hoe je met simpele css dingen al snel veel mooier eruit kunt laten zien. Niks meer dan een simpele ease in en positie veranderingen. 
 Code met de animaties is geupload naar de github. 
 ![Screenshot_7](https://user-images.githubusercontent.com/43336468/109142599-5bc27080-775f-11eb-8075-58e8f0e2ab13.png)
+
+# Section 15: Vuex
+Hoe groter de applicatie wordt, kan de staat en data moeilijk te beheren worden. Daarom verteld Max hoe je VUEX gebruikt.
+Met VUEX kan je data storen en manipuleren en deze delen met alle components. Heel handig als je bijv standaard data hebt of een gedeelde state moet hebben. Max liet zien hoe je met actions mutations kan aansporen iets met data te doen. Misschien wat lastig in het begin, maar max legt het goed uit. Ik heb deze sectie gebruikt voor een persoonlijk project waar ik voor de app laad wat data binnenhaal en wil delen met alle components. VUEX is daar erg geschikt voor.
+
+![Screenshot_9](https://user-images.githubusercontent.com/43336468/109143256-1e121780-7760-11eb-97c4-0d975309162a.png)
 
