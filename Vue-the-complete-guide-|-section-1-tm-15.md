@@ -65,4 +65,14 @@ Voorbeeld Axios vs fetch, kinderspel:
 
 ![Screenshot_6](https://user-images.githubusercontent.com/43336468/109139956-629bb400-775c-11eb-9c07-47cd113b9c80.png)
 
+# Section 13: Routing
+Max legt uit in deze sectie hoe je SPA's maakt met vue, en hoe je de routing hiervoor kan gebruiken. Maar ook waarom je het op deze manier moet gebruiken (geen refresh). Ipv van een ```<a href="link">Link</a>``` gebruik je ```<router-link to="/link"></router-link>``` Op deze manier gebruik je de vue routing. 
+
+![Screenshot_8](https://user-images.githubusercontent.com/43336468/109141137-ae9b2880-775d-11eb-9e08-5a3a52adb553.png)
+
+# Section 14: 
+Smooth is good, een web app voelt toch een stuk beter aan met mooie animaties. In deze sectie liet max zien hoe je o.a lists kunt animeren.
+Leuk om te zien hoe je met simpele css dingen al snel veel mooier eruit kunt laten zien. Niks meer dan een simpele ease in en positie veranderingen. 
+Code met de animaties is geupload naar de github. 
+![Screenshot_7](https://user-images.githubusercontent.com/43336468/109142599-5bc27080-775f-11eb-8075-58e8f0e2ab13.png)
 
