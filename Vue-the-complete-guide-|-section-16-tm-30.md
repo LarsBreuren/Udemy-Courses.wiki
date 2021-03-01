@@ -26,3 +26,9 @@ De JS is gewijzigd en setup is toegevoegd zoals op de screenshot hier beneden:
 
 ![screenshot-www udemy com-2021 03 01-11_32_01](https://user-images.githubusercontent.com/43336468/109485320-d3efa580-7a81-11eb-8d99-c03d54e7bf0d.png)
 
+# Section 20: Reusing functionality: Mixins & Custom composition functions
+code hergebruiken met de composition API, om een applicatie schaalbaar te maken is dit erg handig om te leren. Dat is dan ook de focus van deze sectie. De makkelijkste manier die Max laat zien is global mixins, op deze manier kan je data eenvoudig hergebruiken. 
+Beschrijving mixing: "Mixins are a flexible way to distribute reusable functionalities for Vue components. A mixin object can contain any component options. When a component uses a mixin, all options in the mixin will be “mixed” into the component’s own options." -- vuejs.org
+
+![screenshot-www udemy com-2021 03 01-11_35_35](https://user-images.githubusercontent.com/43336468/109485895-7ad44180-7a82-11eb-906c-b92086c2910f.png)
+
