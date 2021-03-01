@@ -11,3 +11,11 @@ In deze sectie heb ik geleerd hoe authenticatie in Vue werkt. Bijv, rollen toewi
 En ook hoe je bijv een loading en error state toevoegd. Ipv dat de server een sessie aanmaakt, maakt de server nu een token aan die vue kan gebruiken om users toegang te geven tot bepaalde data (zodra de logindata correct is).
 Ik heb geleerd hoe je met de authentication kan inloggen op een SPA zoals vue.
 
+# Section 18: Optimizing & deploying vue apps
+Tot nu toe was alles local, wat prima is tijdens development. Maar uiteindelijk moet je het live zetten, maar hoe doe je dat goed?
+Dus van development naar production. Deze sectie was erg nuttig om erachter te komen waar je aan moet denken om een vue app live te krijgen. Bijv. SEO (head) data, routing en welke files je nodig hebt. Ik ben bezig met mijn portfolio site en mede door deze sectie heb ik deze live gekregen.
+
+![screenshot-www udemy com-2021 03 01-11_25_07](https://user-images.githubusercontent.com/43336468/109484536-d69dcb00-7a80-11eb-87e0-8a01d9a6bfd0.png)
+
+
+
