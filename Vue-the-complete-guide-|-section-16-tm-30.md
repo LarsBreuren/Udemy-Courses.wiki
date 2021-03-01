@@ -17,5 +17,12 @@ Dus van development naar production. Deze sectie was erg nuttig om erachter te k
 
 ![screenshot-www udemy com-2021 03 01-11_25_07](https://user-images.githubusercontent.com/43336468/109484536-d69dcb00-7a80-11eb-87e0-8a01d9a6bfd0.png)
 
+# Section 19: The composition API
+In deze sectie hebben we de grootste toevoeging van vue3 bekeken: De composition API.
+Door de composition API kan je components op een andere manier schrijven, maar niet heel anders.
+De grootste verandering is de manier hoe je JS schrijft. De composition API is optioneel, dus je kan nog steeds old school components schrijven.
+De template code is ongewijzigd, dus dus syntax ```{{ userName }}``` is nog steeds de standaard.
+De JS is gewijzigd en setup is toegevoegd zoals op de screenshot hier beneden:
 
+![screenshot-www udemy com-2021 03 01-11_32_01](https://user-images.githubusercontent.com/43336468/109485320-d3efa580-7a81-11eb-8d99-c03d54e7bf0d.png)
 
