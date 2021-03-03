@@ -67,3 +67,6 @@ Een voorbeeld:
   </li>
 </ul>
 ```
+
+Verdere sections zijn Vue2
+
