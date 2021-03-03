@@ -73,5 +73,8 @@ Het is een stock trader app, met portfolio, stocks en save & load function.
 Je kan stocks kopen, en de prijzen veranderen als je de dag veranderd. Een soort simulatie van het echte traden.
 Erg leuk project om te doen, ik heb deze gedaan met hulp van de videos in de guide. Final code staat in de github.
 
+![Screenshot_10](https://user-images.githubusercontent.com/43336468/109818640-7bf8a080-7c33-11eb-85e9-7ca5bf74baab.png)
+
+
 Verdere sections zijn Vue2
 
