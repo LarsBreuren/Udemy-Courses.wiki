@@ -67,6 +67,11 @@ Een voorbeeld:
   </li>
 </ul>
 ```
+# Final project | The stock trader
+Een wat groter project dat bijna alles van de guide gebruikt. 
+Het is een stock trader app, met portfolio, stocks en save & load function.
+Je kan stocks kopen, en de prijzen veranderen als je de dag veranderd. Een soort simulatie van het echte traden.
+Erg leuk project om te doen, ik heb deze gedaan met hulp van de videos in de guide. Final code staat in de github.
 
 Verdere sections zijn Vue2
 
