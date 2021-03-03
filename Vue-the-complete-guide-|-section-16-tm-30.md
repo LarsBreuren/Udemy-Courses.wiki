@@ -45,4 +45,8 @@ Nieuwe features of verandering van Vue 3 zijn o.a
 - Transition components ```v-enter``` is nu ```v-enter-from```.
 - Vue router wordt nu gemaakt met ```createRouter()```.
 - Vux store wordt nu gemaakt met ```createStore()```.
+- Nieuw teleport component
+- Fragments
+- Composition api's (optioneel).
+
 
