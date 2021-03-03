@@ -33,3 +33,16 @@ Beschrijving mixing: "Mixins are a flexible way to distribute reusable functiona
 
 ![screenshot-www udemy com-2021 03 01-11_35_35](https://user-images.githubusercontent.com/43336468/109485895-7ad44180-7a82-11eb-906c-b92086c2910f.png)
 
+# Section 21: Roundup
+Een (voorlopige) course roundup, geen course.
+
+# Section 22: Vue 2 to Vue 3 Migration
+Max legt hier uit hoe Vue 3 geïntroduceerd wordt in deze section. Door middel van een Phased release process.
+Nieuwe features of verandering van Vue 3 zijn o.a
+- Vue instances worden nu gemaakt met ```createApp()```.
+- Data option moet nu altijd een method zijn.
+- Components worden nu geregistreerd op app ipv op de Vue global object.
+- Transition components ```v-enter``` is nu ```v-enter-from```.
+- Vue router wordt nu gemaakt met ```createRouter()```.
+- Vux store wordt nu gemaakt met ```createStore()```.
+
