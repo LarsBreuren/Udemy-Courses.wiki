@@ -53,6 +53,7 @@ Max gaat iets meer de diepte in in deze sectie, een voornamelijk verschil is de 
 
 # Section 10: Learning resources app
 Een project over components, erg leerzaam. Ik heb Max stap voor stap gevolgd om tot een mooi eindproduct te komen. Code in de github.
+
 ![Screenshot_5](https://user-images.githubusercontent.com/43336468/108991170-08391f80-7698-11eb-930c-b69c9f82cbbe.png)
 
 # Section 11: Forms
