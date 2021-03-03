@@ -61,12 +61,10 @@ Ook laat max zien hoe je bijvoorbeeld "raw HTML" kunt outputten in de DOM, erg h
 Max heeft ook laten zien hoe je met ```v-for``` door data heen kunt loopen.
 Dit werkt heel eenvoudig en vervangt de loops die je kent in traditioneel javaScript.
 Een voorbeeld:
- ```<ul id="example-1">
+ ```
+<ul id="example-1">
   <li v-for="item in items" :key="item.message">
     {{ item.message }}
   </li>
-</ul>```
-
-
-
-
+</ul>
+```
