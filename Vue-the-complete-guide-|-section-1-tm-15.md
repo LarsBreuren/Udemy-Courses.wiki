@@ -43,6 +43,7 @@ Korte uitleg over CLI, simpele manier om snel een effectieve strucuur op te zett
 
 # Section 8: Component communication
 Duidelijke uitleg over de communicatie tussen components. Hoe child en parent components samenwerken. Hoe je data kan delen (props) & custom events. 
+
 ![Screenshot_4](https://user-images.githubusercontent.com/43336468/108989816-4e8d7f00-7696-11eb-8528-c7dcf40c21d3.png)
 
 # Section 9: Diving deeper into components
