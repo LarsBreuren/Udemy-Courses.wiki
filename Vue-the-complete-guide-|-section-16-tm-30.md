@@ -76,5 +76,4 @@ Erg leuk project om te doen, ik heb deze gedaan met hulp van de videos in de gui
 ![Screenshot_10](https://user-images.githubusercontent.com/43336468/109818640-7bf8a080-7c33-11eb-85e9-7ca5bf74baab.png)
 
 
-Verdere sections zijn Vue2
 
