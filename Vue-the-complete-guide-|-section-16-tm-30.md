@@ -53,10 +53,9 @@ Nieuwe features of verandering van Vue 3 zijn o.a
 Introductie naar de volgende sections, enkel informatie videos over de course.
 
 # Section 24 & 25: Using VueJS to interact with the DOM & Using conditionals and rendering lists
-gedetailleerd bekeken hoe de template syntax werkt. 
-En hoe je hier reactive web apps mee kan maken.
+Gedetailleerd bekeken hoe de template syntax werkt en hoe je hier reactive web apps mee kan maken.
 Focus op conditional rendering door middel van bij ```v-if``` & ```v-else```.
-Ook hoe je met bijv eenvoudige code de DOM kunt beinvloeden.
+Ook hoe je met bijv. eenvoudige code de DOM kunt beinvloeden.
 Ook laat max zien hoe je bijvoorbeeld "raw HTML" kunt outputten in de DOM, erg handig als je met data van bijv. een headless CMS werkt.
 Max heeft ook laten zien hoe je met ```v-for``` door data heen kunt loopen.
 Dit werkt heel eenvoudig en vervangt de loops die je kent in traditioneel javaScript.
