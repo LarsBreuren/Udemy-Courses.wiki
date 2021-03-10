@@ -6,6 +6,6 @@ In het begin heb ik de snelheid van de video's al snel op 1.25 gezet, de basis v
 Verder had Max boeiende informatie over animaties en hoe je future-proof CSS schrijft. 
 
 # Conclusie
-Deze course had heel veel boeiende informatie echter was het merendeel een aanvulling of herhaling op dingen die ik al wist, niet zoals de Vue guide waar elke sectie nieuwe info was. Al met al ben ik toch blij dat ik de course (bijna volledig) gedaan heb om mn ogen te openen dat dingen die je denkt te begrijpen soms meer diepgang hebben. En er waren ook secties waar ik nieuwe nuttige dingen heb geleerd zoals GRID.
+Deze course had heel veel boeiende informatie echter was het merendeel een aanvulling of herhaling op dingen die ik al wist, niet zoals de Vue guide waar elke sectie nieuwe info was. Al met al ben ik toch blij dat ik de course gedaan heb om mn ogen te openen dat dingen die je denkt te begrijpen soms meer diepgang hebben. En er waren ook secties waar ik nieuwe nuttige dingen heb geleerd zoals GRID.
 
 
